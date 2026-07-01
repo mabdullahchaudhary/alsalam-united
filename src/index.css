@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0297b1;
+  --color-primary-hover: #107281;
+  --color-secondary: #0f172a;
+  --color-accent: #f8fafc;
+  --color-text-main: #334155;
+
+  --font-sans: "Plus Jakarta Sans", "Cairo", sans-serif;
+
+  --container-max-w: 85rem;
+  --shadow-premium: 0 10px 30px -5px rgba(21, 145, 163, 0.15);
+
+  --animate-fade-up: fade-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-scale-in: scale-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+  @keyframes fade-up {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scale-in {
+    0% {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes shimmer {
+    100% {
+      transform: translateX(200%);
+    }
+  }
+}
+
+@layer base {
+  html {
+    font-size: 15px;
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-text-main font-sans antialiased min-h-screen flex flex-col;
+  }
+
+  ::selection {
+    @apply bg-primary text-white;
+  }
+
+  /* Global Typography Scaling based on the professional design */
+  h1 {
+    font-size: 2.25rem !important; /* 4xl */
+    line-height: 1.1 !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.025em !important;
+  }
+  @media (min-width: 640px) {
+    h1 { font-size: 3rem !important; /* 5xl */ }
+  }
+  @media (min-width: 1024px) {
+    h1 { font-size: 3.75rem !important; /* 6xl */ }
+  }
+  
+  h2 {
+    font-size: 1.875rem !important; /* 3xl */
+    line-height: 1.1 !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.025em !important;
+  }
+  @media (min-width: 640px) {
+    h2 { font-size: 2.25rem !important; /* 4xl */ }
+  }
+  
+  h3 {
+    font-size: 1rem !important; /* base */
+    line-height: 1.25 !important;
+    font-weight: 700 !important;
+  }
+  @media (min-width: 640px) {
+    h3 { font-size: 1.125rem !important; /* lg */ }
+  }
+}
+
+@layer utilities {
+  .max-w-360 {
+    max-width: var(--container-max-w);
+  }
+
+  .smooth-hover {
+    @apply transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)];
+  }
+
+  .premium-shadow {
+    box-shadow: var(--shadow-premium);
+  }
+}
