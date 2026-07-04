@@ -30,9 +30,22 @@ const AboutTrust = () => {
       .then((res) => res.json())
       .then((d) => {
         if (!d.error && d.core) {
+          const features = Array.isArray(d.features) ? d.features : [];
+          const overriddenFeatures = features.map(feat => {
+            if (feat.id === 1) {
+              return { ...feat, title_en: "Work Efficiency", title_ar: "كفاءة في الإنجاز", description_en: "Construction and material supply", description_ar: "المقاولات وتوريد المواد بفعالية" };
+            }
+            if (feat.id === 2) {
+              return { ...feat, title_en: "Client Centric", title_ar: "اهتمامنا العميل", description_en: "We guarantee client satisfaction", description_ar: "رضا العميل مضمون عندنا", icon_name: "Handshake" };
+            }
+            if (feat.id === 4) {
+              return { ...feat, title_en: "Compliance First", title_ar: "الامتثال أولاً", description_en: "Strict adherence to ISO standards", description_ar: "الالتزام الصارم بمعايير الأيزو", icon_name: "ShieldCheck" };
+            }
+            return feat;
+          });
           setData({
             core: d.core,
-            features: Array.isArray(d.features) ? d.features : [],
+            features: overriddenFeatures,
           });
         }
         setLoading(false);
@@ -90,7 +103,7 @@ const AboutTrust = () => {
           <p className="text-sm sm:text-base text-gray-500 font-medium leading-relaxed max-w-2xl mx-auto cursor-default">
             {t(
               "about.desc",
-              "Alsalam United is more than a supplier. We are an engineering partner dedicated to defining the future of industrial logistics and infrastructural scale.",
+              "Construction experience since 2016 dedicated to efficient construction material supply and logistic support.",
             )}
           </p>
         </div>

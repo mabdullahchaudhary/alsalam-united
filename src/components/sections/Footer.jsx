@@ -42,7 +42,7 @@ const Footer = () => {
     }
   };
 
-  const waLink = `https://wa.me/96596641643?text=${encodeURIComponent(isArabic ? "مرحباً، أود الحصول على عرض سعر مخصص لمشروعي." : "Hello, I would like to get a custom quote for my project.")}`;
+  const waLink = `https://wa.me/96555002663?text=${encodeURIComponent(isArabic ? "مرحباً، أود الحصول على عرض سعر مخصص لمشروعي." : "Hello, I would like to get a custom quote for my project.")}`;
 
   return (
     <footer className="w-full bg-secondary text-accent font-sans pt-20 pb-8 relative overflow-hidden">
@@ -68,10 +68,10 @@ const Footer = () => {
               </div>
               <div className="flex flex-col">
                 <span className="font-black text-lg sm:text-xl tracking-tight text-accent">
-                  Al-Salam United Co.
+                  {isArabic ? "شركة السلام المتحدة" : "Al-Salam United Co."}
                 </span>
                 <span className="text-[10px] font-bold text-accent/50 tracking-[0.2em] uppercase">
-                  Construction
+                  {isArabic ? "للمقاولات العامة" : "Construction"}
                 </span>
               </div>
             </Link>
@@ -86,7 +86,7 @@ const Footer = () => {
           {/* Column 2: Quick Links */}
           <div className="min-w-0 flex flex-col gap-4 sm:gap-6">
             <h4 className="font-bold uppercase tracking-widest text-[10px] sm:text-xs text-accent/50">
-              Navigation
+              {t("footer.navigation", "Navigation")}
             </h4>
             <ul className="flex flex-col gap-3 sm:gap-4">
               {[
@@ -112,16 +112,18 @@ const Footer = () => {
           {/* Column 3: Contact Info */}
           <div className="min-w-0 flex flex-col gap-4 sm:gap-6">
             <h4 className="font-bold uppercase tracking-widest text-[10px] sm:text-xs text-accent/50">
-              Connect
+              {t("footer.connect", "Connect")}
             </h4>
             <div className="flex flex-col gap-3 sm:gap-4">
               <div className="flex items-center gap-3 text-accent/70 text-xs sm:text-sm min-w-0">
                 <Phone size={18} className="text-primary" />
-                <span className="truncate">+965 96641643</span>
+                <span className="truncate" dir="ltr">
+                  +965 55002663 / 66995446
+                </span>
               </div>
               <div className="flex items-center gap-3 text-accent/70 text-xs sm:text-sm min-w-0">
                 <EnvelopeSimple size={18} className="text-primary" />
-                <span className="truncate">info@point-int.com</span>
+                <span className="truncate">K1a1h1@hotmail.com</span>
               </div>
               <div className="flex items-start gap-3 text-accent/70 text-xs sm:text-sm">
                 <MapPin size={18} className="text-primary mt-0.5 shrink-0" />
@@ -138,7 +140,7 @@ const Footer = () => {
           {/* Column 4: Social & CTA */}
           <div className="min-w-0 flex flex-col gap-4 sm:gap-6">
             <h4 className="font-bold uppercase tracking-widest text-[10px] sm:text-xs text-accent/50">
-              Follow Us
+              {t("footer.follow_us", "Follow Us")}
             </h4>
             <div className="flex items-center gap-3 flex-wrap">
               {socialLinks.map((link) => {
@@ -172,7 +174,9 @@ const Footer = () => {
         {/* Bottom Bar (Cleaned) */}
         <div className="pt-8 border-t border-accent/10 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-accent/40 text-xs font-medium text-center sm:text-start">
-            &copy; {currentYear} Al-Salam United Co. All rights reserved.
+            {isArabic
+              ? `© ${currentYear} شركة السلام المتحدة. جميع الحقوق محفوظة.`
+              : `© ${currentYear} Al-Salam United Co. All rights reserved.`}
           </p>
         </div>
       </div>

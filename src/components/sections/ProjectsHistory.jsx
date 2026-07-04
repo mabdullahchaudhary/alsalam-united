@@ -79,7 +79,7 @@ const ProjectsHistory = () => {
           <p className="text-gray-500 font-medium text-sm sm:text-base leading-relaxed">
             {t(
               "projects.desc",
-              "Explore our history of large-scale execution. From remote site cabins to vast steel structures, Alsalam United delivers on time.",
+              "Explore our history of large-scale execution. From remote site cabins to vast steel structures.",
             )}
           </p>
         </div>
@@ -123,7 +123,7 @@ const ProjectsHistory = () => {
                   dir="ltr"
                 >
                   <span className="uppercase tracking-wider">
-                    {t("projects.view", "View")} Case Study
+                    {t("projects.view_case_study", "View Case Study")}
                   </span>
                   <ArrowRight
                     size={14}

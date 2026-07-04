@@ -4,6 +4,7 @@ import {
   PaperPlaneRight,
   MapPin,
   PhoneCall,
+  EnvelopeSimple,
   Headset,
   CircleNotch,
   ShieldCheck,
@@ -51,10 +52,10 @@ const ContactSection = () => {
   }, []);
 
   const methodsContent = t("contact.methods", { returnObjects: true }) || [];
-  const icons = [MapPin, PhoneCall];
+  const icons = [MapPin, PhoneCall, EnvelopeSimple];
 
   const contactMethods = Array.isArray(methodsContent)
-    ? methodsContent.slice(0, 2).map((method, idx) => ({
+    ? methodsContent.slice(0, 3).map((method, idx) => ({
         ...method,
         Icon: icons[idx] || MapPin,
       }))

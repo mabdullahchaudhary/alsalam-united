@@ -137,7 +137,7 @@ const WorkProcess = () => {
                 )}
 
                 <div className="relative z-10 w-full flex flex-col items-center">
-                  <div className="relative w-20 h-20 flex items-center justify-center mb-6">
+                  <div className="relative w-20 h-20 flex items-center justify-center mb-6 bg-[#FAFAFA] rounded-full">
                     {/* Background Ring - Added viewBox */}
                     <svg
                       viewBox="0 0 80 80"

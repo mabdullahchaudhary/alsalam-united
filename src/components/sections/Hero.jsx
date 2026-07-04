@@ -166,10 +166,9 @@ const Hero = () => {
   }, []);
 
   const dynamicWords = [
-    { text: t("hero.dynamic_words.logistics", "Logistics") },
-    { text: t("hero.dynamic_words.warehouses", "Warehouses") },
-    { text: t("hero.dynamic_words.panels", "Sandwich Panels") },
-    { text: t("hero.dynamic_words.construction", "Construction") },
+    { text: t("hero.dynamic_words.gypsum", "Gypsum Board") },
+    { text: t("hero.dynamic_words.cement", "Cement Board") },
+    { text: t("hero.dynamic_words.panels", "Sandwich Panel") },
   ];
 
   const SLIDE_DURATION = 5000;
@@ -206,10 +205,11 @@ const Hero = () => {
     setProgress(0);
   };
 
-  const waLink = `https://wa.me/96596641643?text=${encodeURIComponent(
-    isArabic
-      ? "مرحباً، أود مناقشة مشروع جديد مع شركة السلام المتحدة."
-      : "Hello, I'm interested in starting a new project with Alsalam United.",
+  const waLink = `https://wa.me/96555002663?text=${encodeURIComponent(
+    t(
+      "hero.whatsapp_message",
+      "Hello, I'm interested in starting a new project with Alsalam United.",
+    ),
   )}`;
 
   return (
@@ -245,15 +245,15 @@ const Hero = () => {
                 className="w-[85%] h-[85%] object-contain"
               />
             </div>
-            <span className="text-[11px] sm:text-xs font-bold text-white uppercase tracking-[0.15em]">
+            <span className="text-[10px] sm:text-[11px] font-bold text-white uppercase tracking-[0.15em]">
               {t("hero.company_name", "Alsalam United")}
             </span>
           </div>
 
           <h1
-            className={`text-4xl sm:text-5xl lg:text-7xl font-black text-white leading-[1.15] sm:leading-[1.1] tracking-tight w-full transform transition-all duration-1000 delay-150 ease-[cubic-bezier(0.16,1,0.3,1)] ${isLoaded ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"}`}
+            className={`text-2xl sm:text-3xl lg:text-5xl font-black text-white leading-[1.2] sm:leading-[1.15] tracking-tight w-full transform transition-all duration-1000 delay-150 ease-[cubic-bezier(0.16,1,0.3,1)] ${isLoaded ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"}`}
           >
-            {t("hero.heading_line1", "Advanced Supply &")}
+            {t("hero.heading_line1", "Supply of construction materials")}
             <br />
             <span className="relative inline-grid overflow-hidden align-bottom text-primary min-h-[1.2em]">
               {dynamicWords.map((item, index) => (
@@ -270,15 +270,15 @@ const Hero = () => {
               ))}
             </span>
             <br />
-            {t("hero.heading_line2", "Infrastructure")}
+            {t("hero.heading_line2", "Installation Materials")}
           </h1>
 
           <p
-            className={`text-sm sm:text-lg text-white/70 font-medium leading-relaxed max-w-2xl transform transition-all duration-1000 delay-300 ease-[cubic-bezier(0.16,1,0.3,1)] ${isLoaded ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"}`}
+            className={`text-xs sm:text-sm text-white/70 font-medium leading-relaxed max-w-2xl transform transition-all duration-1000 delay-300 ease-[cubic-bezier(0.16,1,0.3,1)] ${isLoaded ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"}`}
           >
             {t(
               "hero.description",
-              "Leveraging 10+ years of engineering excellence. We provide premium wholesale materials including Sandwich Panels & Cement Boards, with a robust logistics network.",
+              "We have 10+ years experience of warehouse construction and car shades.",
             )}
           </p>
 
@@ -289,10 +289,10 @@ const Hero = () => {
               href={waLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="cursor-pointer group bg-primary text-white px-8 py-3.5 rounded-full font-bold text-[13px] uppercase tracking-wider shadow-[0_0_30px_rgba(21,145,163,0.4)] hover:shadow-[0_0_40px_rgba(21,145,163,0.7)] hover:-translate-y-1 transition-all duration-300 flex items-center gap-2 outline-none"
+              className="cursor-pointer group bg-primary text-white px-5 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider shadow-[0_0_30px_rgba(21,145,163,0.4)] hover:shadow-[0_0_40px_rgba(21,145,163,0.7)] hover:-translate-y-1 transition-all duration-300 flex items-center gap-2 outline-none"
             >
               <WhatsappLogo
-                size={20}
+                size={18}
                 weight="fill"
                 className="group-hover:scale-110 transition-transform"
               />
@@ -307,11 +307,11 @@ const Hero = () => {
                   .getElementById("blog")
                   ?.scrollIntoView({ behavior: "smooth" });
               }}
-              className="cursor-pointer group bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-3.5 rounded-full font-bold text-[13px] uppercase tracking-wider hover:bg-white/20 hover:-translate-y-1 transition-all duration-300 flex items-center gap-2 outline-none"
+              className="cursor-pointer group bg-white/10 backdrop-blur-md text-white border border-white/20 px-5 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider hover:bg-white/20 hover:-translate-y-1 transition-all duration-300 flex items-center gap-2 outline-none"
             >
-              <div className="w-6 h-6 rounded-full bg-white/20 flex items-center justify-center group-hover:bg-primary transition-colors">
+              <div className="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center group-hover:bg-primary transition-colors">
                 <Play
-                  size={10}
+                  size={8}
                   weight="fill"
                   className="text-white rtl:rotate-180 transition-colors"
                 />
@@ -338,7 +338,7 @@ const Hero = () => {
                     weight="duotone"
                     className="text-primary opacity-90 group-hover:scale-110 transition-transform duration-300 hidden sm:block"
                   />
-                  <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                  <h3 className="text-xl sm:text-2xl font-black text-white tracking-tight">
                     <AnimatedNumber
                       end={stat.stat_value}
                       suffix={
@@ -349,7 +349,7 @@ const Hero = () => {
                   </h3>
                 </div>
                 <p
-                  className="text-[10px] sm:text-[11px] font-bold text-white/60 uppercase tracking-widest text-center"
+                  className="text-[9px] sm:text-[10px] font-bold text-white/60 uppercase tracking-widest text-center"
                   dir={isArabic ? "rtl" : "ltr"}
                 >
                   {isArabic ? stat.stat_label_ar : stat.stat_label_en}

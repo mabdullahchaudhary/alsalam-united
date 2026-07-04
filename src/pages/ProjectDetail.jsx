@@ -85,7 +85,7 @@ const ProjectDetail = () => {
       </div>
     );
 
-  const waLink = `https://wa.me/96596641643?text=${encodeURIComponent(`Hello, I'm interested in referencing the project ${isArabic ? project.client_name_ar : project.client_name_en}.`)}`;
+  const waLink = `https://wa.me/96555002663?text=${encodeURIComponent(`Hello, I'm interested in referencing the project ${isArabic ? project.client_name_ar : project.client_name_en}.`)}`;
 
   return (
     <div className="w-full bg-[#FAFAFA] font-sans min-h-screen pt-28 lg:pt-32 pb-20 px-4 sm:px-6 lg:px-8 text-start">

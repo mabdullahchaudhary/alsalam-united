@@ -163,10 +163,6 @@ const Testimonials = () => {
           0% { transform: translateX(0); }
           100% { transform: translateX(-50%); }
         }
-        /* Automatically reverses direction for pristine RTL support */
-        [dir="rtl"] .marquee-container {
-          animation-direction: reverse;
-        }
       `}</style>
 
       {/* Decorative Blur Elements */}
@@ -254,7 +250,7 @@ const Testimonials = () => {
           <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-accent to-transparent" />
 
           {/* Marquee Wrapper with Pause On Hover capability */}
-          <div className="group flex overflow-hidden">
+          <div className="group flex overflow-hidden" dir="ltr">
             <div
               className="marquee-container flex w-max items-stretch gap-6 py-4 will-change-transform group-hover:[animation-play-state:paused]"
               style={{
@@ -265,6 +261,7 @@ const Testimonials = () => {
                 <article
                   key={`${review.id || idx}-${idx}`}
                   className="flex w-[20rem] shrink-0 flex-col justify-between rounded-2xl bg-white p-6 shadow-sm ring-1 ring-primary/5 transition-all duration-300 hover:shadow-md hover:-translate-y-1"
+                  dir={isArabic ? "rtl" : "ltr"}
                 >
                   <div>
                     {/* Card Header Top */}

@@ -164,9 +164,9 @@ const Navbar = () => {
     setTimeout(() => setIsSwitchingLang(false), 100);
   };
 
-  const waLink = `https://wa.me/96596641643?text=${encodeURIComponent(
+  const waLink = `https://wa.me/96555002663?text=${encodeURIComponent(
     isArabic
-      ? "مرحباً، أود الحصول على عرض سعر من شركة السلام المتحدة."
+      ? "يا هلا، بغيت تسعيرة من شركة السلام المتحدة."
       : "Hello, I would like to get a quote from Al-Salam United Co.",
   )}`;
 

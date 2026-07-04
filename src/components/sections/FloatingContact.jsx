@@ -18,19 +18,19 @@ const FloatingContact = () => {
     {
       name: t("floating.whatsapp", "WhatsApp"),
       icon: WhatsappLogo,
-      href: "https://wa.me/96596641643",
+      href: "https://wa.me/96555002663",
       color: "bg-[#25D366]",
     },
     {
       name: t("floating.call", "Call Desk"),
       icon: PhoneCall,
-      href: "tel:+96596641643",
+      href: "tel:+96555002663",
       color: "bg-blue-600",
     },
     {
       name: t("floating.email", "Email Us"),
       icon: EnvelopeSimple,
-      href: "mailto:info@alsalamunited.com",
+      href: "mailto:K1a1h1@hotmail.com",
       color: "bg-secondary",
     },
   ];

@@ -16,7 +16,7 @@ const Login = () => {
   const { t, i18n } = useTranslation();
   const isArabic = i18n.language === "ar";
 
-  const [email, setEmail] = useState("admin@point.com");
+  const [email, setEmail] = useState("admin@alsalamunited.com");
   const [password, setPassword] = useState("123456");
   const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -127,7 +127,7 @@ const Login = () => {
                   onChange={(e) => setEmail(e.target.value)}
                   required
                   className="w-full bg-gray-50 border border-gray-200 text-secondary rounded-xl ps-12 pe-4 py-4 text-sm font-bold focus:outline-none focus:border-primary focus:bg-white transition-all shadow-sm"
-                  placeholder="admin@point.com"
+                  placeholder="admin@alsalamunited.com"
                   dir="ltr"
                 />
               </div>

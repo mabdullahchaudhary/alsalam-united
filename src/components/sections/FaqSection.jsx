@@ -4,9 +4,9 @@ import { CaretDown, ChatCircleDots } from "@phosphor-icons/react";
 
 const defaultFaqs = [
   {
-    question: "What are the core capabilities of Alsalam United?",
+    question: "What are the core capabilities of AlSalam United?",
     answer:
-      "We specialize in Heavy Fleet Logistics, Wholesale Materials Supply (including Sandwich Panels and Cement Boards), and comprehensive Engineering & Building Construction.",
+      "We specialize in wholesale materials (sandwich panels, gypsum board and cement board) and we also provide comprehensive engineering & building construction.",
   },
   {
     question: "Do you handle nationwide dispatch operations in Kuwait?",
@@ -16,10 +16,10 @@ const defaultFaqs = [
   {
     question: "Are your wholesale materials compliant with industry standards?",
     answer:
-      "Absolutely. All our structural materials adhere to compliance protocols and ISO standards to guarantee maximum integrity for your projects.",
+      "All our structural and building materials completely comply with Kuwait specifications and ISO standards to guarantee the best quality for your project.",
   },
   {
-    question: "How can I request a technical plan or bulk material estimate?",
+    question: "How can I get a bulk material estimate for delivery?",
     answer:
       "You can submit your project details through our Commercial Desk via the Contact form. Our engineering team evaluates the scope and typically responds within 24 hours with a tailored commercial estimate.",
   },
