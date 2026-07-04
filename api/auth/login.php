@@ -19,7 +19,7 @@ try {
     // 2. CREATE DEFAULT ADMIN IF EMPTY
     $stmt = $pdo->query("SELECT COUNT(*) FROM admin_users");
     if ($stmt->fetchColumn() == 0) {
-        $defaultEmail = 'admin@point.com';
+        $defaultEmail = 'admin@alsalamunited.com';
         // Password ko strongly encrypt kar ke save kar rahe hain
         $defaultPassword = password_hash('123456', PASSWORD_BCRYPT);
         
