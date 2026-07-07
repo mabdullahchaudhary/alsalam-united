@@ -10,7 +10,6 @@ import Home from "./pages/public/Home";
 import CapabilityDetail from "./pages/CapabilityDetail";
 import Login from "./pages/admin/Login";
 import Dashboard from "./pages/admin/Dashboard";
-import ProjectDetail from "./pages/ProjectDetail";
 import "./i18n";
 import LanguageModal from "./components/LanguageModal";
 
@@ -31,7 +30,6 @@ const LayoutContent = () => {
           <Route path="/:type/:slug" element={<CapabilityDetail />} />
           <Route path="/admin" element={<Login />} />
           <Route path="/admin/dashboard" element={<Dashboard />} />
-          <Route path="/project/:slug" element={<ProjectDetail />} />
         </Routes>
       </main>
 

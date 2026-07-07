@@ -40,9 +40,10 @@ const resources = {
         whatsapp_message:
           "Hello, I'm interested in starting a new project with Alsalam United.",
         dynamic_words: {
-          gypsum: "Gypsum Board",
-          cement: "Cement Board",
-          panels: "Sandwich Panel",
+          blacksmithing: "Blacksmithing",
+          aluminum: "Aluminum Works",
+          doors: "Doors",
+          windows: "Windows",
         },
       },
       overview: {
@@ -103,12 +104,12 @@ const resources = {
           {
             question: "What are the core capabilities of AlSalam United?",
             answer:
-              "We specialize in wholesale materials (sandwich panels, gypsum board and cement board) and we also provide comprehensive engineering & building construction.",
+              "We deliver high-quality, precise, and fast solutions, specializing in doors, windows, portable cabins, car shades, warehouses, and wholesale sandwich panels.",
           },
           {
             question: "Do you handle nationwide dispatch operations in Kuwait?",
             answer:
-              "Yes, our extensive fleet unit and on-site transit infrastructure support large-scale nationwide delivery and dispatch operations across Kuwait, ensuring timely arrival of materials.",
+              "No, AlSalam United focuses strictly on manufacturing and supply, and we do not provide shipping or delivery services.",
           },
           {
             question:
@@ -126,7 +127,7 @@ const resources = {
       about: {
         subtitle: "Enterprise Standards",
         title1: "Architecture Trust.",
-        title2: "Since 2016.",
+        title2: "Trusted since 2016",
         desc: "Construction experience since 2016 dedicated to efficient construction material supply and logistic support.",
         years_of: "Years of",
         engineering: "Engineering",
@@ -387,9 +388,10 @@ const resources = {
         whatsapp_message:
           "يا هلا، بغيت أستفسر بخصوص بَدء مشروع جديد مع شركة السلام المتحدة.",
         dynamic_words: {
-          gypsum: "جبس بورد",
-          cement: "أسمنت بورد",
-          panels: "ساندوتش بانل",
+          blacksmithing: "حدادة",
+          aluminum: "أعمال الألمنيوم",
+          doors: "بيبان",
+          windows: "درايش",
         },
       },
       footer: {
@@ -425,12 +427,12 @@ const resources = {
           {
             question: "شنو هي التخصصات الأساسية لشركة السلام المتحدة؟",
             answer:
-              "احنا متخصصين في بيع المواد بالجملة (ألواح الساندوتش بانل، الجبس بورد، والأسمنت بورد)، ونوفر بعد خدمات هندسية ومقاولات بناء شاملة.",
+              "نقدم حلول سريعة وعالية الجودة والدقة، ومتخصصين في الأبواب، الشبابيك، الكبائن الجاهزة (شاليهات)، مظلات السيارات، المخازن، والبيع بالجملة للساندوتش بانل.",
           },
           {
-            question: "هل توصلون لكل مناطق الكويت؟",
+            question: "هل توفرون عمليات شحن أو توصيل لكل مناطق الكويت؟",
             answer:
-              "إي نعم، أسطول النقل عندنا وشبكتنا اللوجستية يغطون التوصيل لكل مناطق الكويت بكميات كبيرة، ونضمن لك وصول المواد بالوقت المتفق عليه.",
+              "لا، شركة السلام المتحدة تخصصها بس تصنيع وتوريد، وما نوفر خدمات شحن أو توصيل.",
           },
           {
             question: "هل مواد البناء عندكم مطابقة للمواصفات؟",
@@ -447,7 +449,7 @@ const resources = {
       about: {
         subtitle: "معايير شركتنا",
         title1: "ثقة في المعمار.",
-        title2: "منذ عام 2016.",
+        title2: "ثقة منذ عام ٢٠١٦.",
         desc: "خبرة في مجال المقاولات من سنة ٢٠١٦، مكرسين جهودنا لتوريد مواد البناء بكفاءة عالية وتوفير الدعم اللوجستي.",
         years_of: "سنوات من",
         engineering: "الهندسة",

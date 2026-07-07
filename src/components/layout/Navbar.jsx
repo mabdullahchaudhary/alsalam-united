@@ -96,26 +96,6 @@ const Navbar = () => {
       ],
     },
     {
-      name: t("navbar.services", "Services"),
-      path: "#services",
-      isScroll: true,
-      Icon: Wrench,
-      submenu: [
-        {
-          name: t("navbar.warehouses", "Warehouses"),
-          path: "#services",
-          isScroll: true,
-          Icon: Warehouse,
-        },
-        {
-          name: t("navbar.car_shades", "Car Shades"),
-          path: "#services",
-          isScroll: true,
-          Icon: CarProfile,
-        },
-      ],
-    },
-    {
       name: t("navbar.about_us", "About Us"),
       path: "#about",
       isScroll: true,
@@ -183,24 +163,21 @@ const Navbar = () => {
 
       {/* Main Header Container */}
       <header
-        className={`fixed top-0 z-50 w-full font-sans pointer-events-none flex flex-col items-center transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-          isVisible ? "translate-y-0" : "-translate-y-full"
-        }`}
+        className={`fixed top-0 z-50 w-full font-sans pointer-events-none flex flex-col items-center transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${isVisible ? "translate-y-0" : "-translate-y-full"
+          }`}
       >
         {/* Top Banner (Images) */}
         <div
-          className={`w-full pointer-events-auto transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-            scrolled
+          className={`w-full pointer-events-auto transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${scrolled
               ? "bg-white/90 backdrop-blur-md border-b border-black/5 shadow-sm"
               : "bg-white"
-          }`}
+            }`}
         >
           <div
-            className={`hidden lg:flex max-w-[85rem] mx-auto px-8 items-center justify-between w-full transition-all duration-500 ${
-              scrolled
+            className={`hidden lg:flex max-w-[85rem] mx-auto px-8 items-center justify-between w-full transition-all duration-500 ${scrolled
                 ? "h-14 opacity-0 -translate-y-full absolute"
                 : "h-24 opacity-100 translate-y-0 relative"
-            }`}
+              }`}
           >
             <img
               src="/assets/left.png"
@@ -229,11 +206,10 @@ const Navbar = () => {
 
           {/* Mobile Top Banner */}
           <div
-            className={`flex lg:hidden w-full px-5 items-center justify-between gap-4 transition-all duration-500 ${
-              scrolled
+            className={`flex lg:hidden w-full px-5 items-center justify-between gap-4 transition-all duration-500 ${scrolled
                 ? "h-0 opacity-0 overflow-hidden"
                 : "h-20 opacity-100 py-3"
-            }`}
+              }`}
           >
             <img
               src="/assets/left.png"

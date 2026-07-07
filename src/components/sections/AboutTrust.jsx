@@ -94,10 +94,7 @@ const AboutTrust = () => {
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-secondary tracking-tight mb-5">
-            {t("about.title1", "Architecture Trust.")}{" "}
-            <span className="text-primary hover:text-secondary transition-colors duration-500 inline-block">
-              {t("about.title2", "Since 2016.")}
-            </span>
+            {t("about.title2", "Trusted since 2016")}
           </h2>
 
           <p className="text-sm sm:text-base text-gray-500 font-medium leading-relaxed max-w-2xl mx-auto cursor-default">

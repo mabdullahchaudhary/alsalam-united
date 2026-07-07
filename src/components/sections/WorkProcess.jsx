@@ -83,7 +83,7 @@ const WorkProcess = () => {
   const circleCircumference = 2 * Math.PI * circleRadius;
 
   return (
-    <section className="relative w-full py-20 lg:py-32 bg-[#FAFAFA] overflow-hidden font-sans">
+    <section className="relative w-full py-12 lg:py-16 bg-[#FAFAFA] overflow-hidden font-sans">
       <div className="max-w-[85rem] mx-auto px-5 lg:px-8 relative z-10">
         <div className="flex flex-col items-center text-center mb-16 lg:mb-24">
           <div className="flex items-center gap-2.5 bg-white border border-black/5 shadow-sm px-4 py-2 rounded-full mb-6">
@@ -172,13 +172,12 @@ const WorkProcess = () => {
                     </svg>
 
                     <div
-                      className={`w-14 h-14 rounded-full flex items-center justify-center shadow-md transition-all duration-500 z-10 ${
-                        isActive
+                      className={`w-14 h-14 rounded-full flex items-center justify-center shadow-md transition-all duration-500 z-10 ${isActive
                           ? "bg-primary text-white scale-110 shadow-primary/30"
                           : isCompleted
                             ? "bg-primary/10 text-primary"
                             : "bg-white text-secondary/30"
-                      }`}
+                        }`}
                     >
                       <step.Icon
                         size={24}
@@ -188,36 +187,32 @@ const WorkProcess = () => {
                   </div>
 
                   <div
-                    className={`w-full max-w-[280px] lg:max-w-[90%] bg-white rounded-3xl p-6 lg:p-7 text-center transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] border ${
-                      isActive
+                    className={`w-full max-w-[280px] lg:max-w-[90%] bg-white rounded-3xl p-6 lg:p-7 text-center transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] border ${isActive
                         ? "shadow-[0_20px_40px_-15px_rgba(21,145,163,0.2)] border-primary/30 -translate-y-2 scale-[1.02]"
                         : isCompleted
                           ? "shadow-sm border-black/5 opacity-100"
                           : "shadow-sm border-black/5 opacity-50"
-                    }`}
+                      }`}
                   >
                     <div
-                      className={`inline-flex items-center justify-center px-3 py-1 rounded-full text-[9px] font-bold tracking-[0.2em] uppercase mb-4 transition-colors duration-500 ${
-                        isActive
+                      className={`inline-flex items-center justify-center px-3 py-1 rounded-full text-[9px] font-bold tracking-[0.2em] uppercase mb-4 transition-colors duration-500 ${isActive
                           ? "bg-primary/10 text-primary"
                           : "bg-gray-50 text-secondary/40"
-                      }`}
+                        }`}
                     >
                       {t("work_process.step", "STEP")} {step.id}
                     </div>
 
                     <h3
-                      className={`text-lg lg:text-xl font-bold mb-3 transition-colors duration-500 ${
-                        isActive ? "text-secondary" : "text-secondary/70"
-                      }`}
+                      className={`text-lg lg:text-xl font-bold mb-3 transition-colors duration-500 ${isActive ? "text-secondary" : "text-secondary/70"
+                        }`}
                     >
                       {step.title}
                     </h3>
 
                     <p
-                      className={`text-[13px] font-medium leading-relaxed transition-colors duration-500 ${
-                        isActive ? "text-secondary/70" : "text-secondary/50"
-                      }`}
+                      className={`text-[13px] font-medium leading-relaxed transition-colors duration-500 ${isActive ? "text-secondary/70" : "text-secondary/50"
+                        }`}
                     >
                       {step.desc}
                     </p>

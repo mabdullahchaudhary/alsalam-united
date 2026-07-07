@@ -15,7 +15,7 @@ const CapabilitiesModule = () => {
   const { t, i18n } = useTranslation();
   const isArabic = i18n.language === "ar";
 
-  const [data, setData] = useState({ products: [], services: [] });
+  const [data, setData] = useState({ products: [] });
   const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState("products");
   const [modalState, setModalState] = useState({
@@ -39,7 +39,6 @@ const CapabilitiesModule = () => {
       .then((d) => {
         setData({
           products: Array.isArray(d.products) ? d.products : [],
-          services: Array.isArray(d.services) ? d.services : [],
         });
         setLoading(false);
       })
@@ -236,23 +235,19 @@ const CapabilitiesModule = () => {
           className="w-full sm:w-auto flex items-center justify-center gap-2 bg-secondary text-white px-5 py-3 rounded-xl text-sm font-bold hover:bg-primary transition-colors border-none outline-none cursor-pointer"
         >
           <Plus size={16} weight="bold" /> {t("admin.capabilities.new", "New")}{" "}
-          {activeTab === "products"
-            ? t("admin.capabilities.product", "Wholesale Item")
-            : t("admin.capabilities.service", "Service")}
+          {t("admin.capabilities.product", "Wholesale Item")}
         </button>
       </div>
 
       <div className="bg-white rounded-3xl border border-gray-200 shadow-sm overflow-hidden mb-10">
         <div className="flex border-b border-gray-200 bg-gray-50 flex-wrap">
-          {["products", "services"].map((tab) => (
+          {["products"].map((tab) => (
             <button
               key={tab}
               onClick={() => setActiveTab(tab)}
               className={`flex-1 min-w-[140px] py-4 text-xs font-bold uppercase tracking-widest transition-colors border-none outline-none cursor-pointer ${activeTab === tab ? "text-primary border-b-4 border-primary bg-white" : "text-gray-500 hover:text-secondary bg-transparent"}`}
             >
-              {tab === "products"
-                ? t("admin.capabilities.tab_products", "Wholesale Data")
-                : t("admin.capabilities.tab_services", "Service Directory")}
+              {t("admin.capabilities.tab_products", "Wholesale Data")}
             </button>
           ))}
         </div>
@@ -338,7 +333,7 @@ const CapabilitiesModule = () => {
             <div className="p-5 sm:p-6 border-b border-gray-100 flex justify-between items-center shrink-0 bg-gray-50">
               <h3 className="text-xl font-bold text-secondary capitalize">
                 {modalState.mode}{" "}
-                {modalState.type === "products" ? "Wholesale" : "Service"}
+                Wholesale
               </h3>
               <button
                 onClick={() => setModalState({ isOpen: false })}
@@ -684,10 +679,10 @@ const CapabilitiesModule = () => {
                     ))}
                     {(!modalState.item.gallery_images ||
                       modalState.item.gallery_images.length === 0) && (
-                      <div className="col-span-2 sm:col-span-4 text-center py-6 text-gray-400 text-xs font-bold border-2 border-dashed border-gray-300 rounded-xl bg-white">
-                        No extra images added.
-                      </div>
-                    )}
+                        <div className="col-span-2 sm:col-span-4 text-center py-6 text-gray-400 text-xs font-bold border-2 border-dashed border-gray-300 rounded-xl bg-white">
+                          No extra images added.
+                        </div>
+                      )}
                   </div>
                 </div>
               </div>

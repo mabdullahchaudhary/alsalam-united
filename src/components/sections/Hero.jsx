@@ -53,15 +53,6 @@ const defaultFallbackStats = [
     icon_name: "Buildings",
   },
   {
-    id: 2,
-    stat_value: 100,
-    stat_suffix_en: "+",
-    stat_suffix_ar: "+",
-    stat_label_en: "Fleet Unit",
-    stat_label_ar: "وحدة أسطول",
-    icon_name: "Truck",
-  },
-  {
     id: 3,
     stat_value: 50,
     stat_suffix_en: "k+",
@@ -69,15 +60,6 @@ const defaultFallbackStats = [
     stat_label_en: "Qty Supp.",
     stat_label_ar: "الكمية الموردة",
     icon_name: "ChartBar",
-  },
-  {
-    id: 4,
-    stat_value: 10,
-    stat_suffix_en: "+",
-    stat_suffix_ar: "+",
-    stat_label_en: "Years Exp.",
-    stat_label_ar: "سنوات خبرة",
-    icon_name: "Trophy",
   },
 ];
 
@@ -166,9 +148,10 @@ const Hero = () => {
   }, []);
 
   const dynamicWords = [
-    { text: t("hero.dynamic_words.gypsum", "Gypsum Board") },
-    { text: t("hero.dynamic_words.cement", "Cement Board") },
-    { text: t("hero.dynamic_words.panels", "Sandwich Panel") },
+    { text: t("hero.dynamic_words.blacksmithing", "Blacksmithing") },
+    { text: t("hero.dynamic_words.aluminum", "Aluminum Works") },
+    { text: t("hero.dynamic_words.doors", "Doors") },
+    { text: t("hero.dynamic_words.windows", "Windows") },
   ];
 
   const SLIDE_DURATION = 5000;
@@ -322,7 +305,7 @@ const Hero = () => {
         </div>
 
         <div
-          className={`mt-10 lg:mt-14 w-full max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-0 divide-x-0 sm:divide-x sm:rtl:divide-x-reverse divide-white/10 bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-5 shadow-2xl transform transition-all duration-1000 delay-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${isLoaded ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"}`}
+          className={`mt-10 lg:mt-14 w-full max-w-4xl mx-auto grid grid-cols-2 gap-4 sm:gap-0 divide-x-0 sm:divide-x sm:rtl:divide-x-reverse divide-white/10 bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-5 shadow-2xl transform transition-all duration-1000 delay-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${isLoaded ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"}`}
         >
           {dynamicStats.map((stat) => {
             const IconComponent =

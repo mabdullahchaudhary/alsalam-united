@@ -4,7 +4,7 @@ import Hero from "../../components/sections/Hero";
 import WorkProcess from "../../components/sections/WorkProcess";
 import Testimonials from "../../components/sections/Testimonials";
 import ContactSection from "../../components/sections/ContactSection";
-import ProjectsHistory from "../../components/sections/ProjectsHistory";
+
 import FaqSection from "../../components/sections/FaqSection";
 import FloatingContact from "../../components/sections/FloatingContact";
 
@@ -15,8 +15,9 @@ const Home = () => {
       <Hero />
       <AboutTrust />
       <Capabilities />
+
       <WorkProcess />
-      <ProjectsHistory />
+
       <Testimonials />
       <ContactSection />
       <FaqSection />

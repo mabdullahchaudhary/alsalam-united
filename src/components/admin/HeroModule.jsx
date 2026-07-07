@@ -183,7 +183,7 @@ const HeroModule = () => {
       <h3 className="text-xl font-black text-secondary mb-5">
         Performance Stats
       </h3>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         {stats.map((stat) => {
           const Icon = PhosphorIcons[stat.icon_name] || ChartBar;
           return (

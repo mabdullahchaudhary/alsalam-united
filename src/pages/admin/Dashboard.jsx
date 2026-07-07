@@ -17,7 +17,6 @@ import {
   LinkBreak,
 } from "@phosphor-icons/react";
 
-import ProjectsModule from "../../components/admin/ProjectsModule";
 import Overview from "../../components/admin/Overview";
 import ClientInquiries from "../../components/admin/ClientInquiries";
 import HeroModule from "../../components/admin/HeroModule";
@@ -51,11 +50,6 @@ const sectionMeta = {
   testimonials: {
     eyebrow: "Social Proof",
     description: "Curate testimonials to keep the page credible and current.",
-  },
-  projects: {
-    eyebrow: "Project Timeline",
-    description:
-      "Showcase completed work with a clean, enterprise presentation.",
   },
   "social-links": {
     eyebrow: "Footer Links",
@@ -107,11 +101,6 @@ const Dashboard = () => {
       id: "testimonials",
       name: t("admin.dashboard.testimonials", "Testimonials"),
       icon: ChatCircleText,
-    },
-    {
-      id: "projects",
-      name: t("admin.dashboard.projects", "Project History"),
-      icon: Buildings,
     },
     {
       id: "social-links",
@@ -350,7 +339,6 @@ const Dashboard = () => {
                 {activeTab === "about-trust" && <AboutModule />}
                 {activeTab === "capabilities" && <CapabilitiesModule />}
                 {activeTab === "testimonials" && <TestimonialsModule />}
-                {activeTab === "projects" && <ProjectsModule />}
                 {activeTab === "social-links" && <FooterModule />}
                 {activeTab === "settings" && <SettingsModule />}
               </div>

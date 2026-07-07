@@ -55,11 +55,10 @@ const FloatingContact = () => {
         {contactLinks.map((link, index) => (
           <div
             key={index}
-            className={`flex items-center gap-4 transition-all duration-500 ease-out ${
-              isOpen
-                ? "opacity-100 translate-y-0 scale-100"
+            className={`flex items-center gap-4 transition-all duration-500 ease-out ${isOpen
+                ? "opacity-100 translate-y-0 scale-100 pointer-events-auto"
                 : "opacity-0 translate-y-6 scale-90 pointer-events-none"
-            }`}
+              }`}
             style={{ transitionDelay: isOpen ? `${index * 80}ms` : "0ms" }}
             dir={isArabic ? "rtl" : "ltr"}
           >
@@ -73,7 +72,7 @@ const FloatingContact = () => {
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className={`pointer-events-auto w-12 h-12 rounded-full flex items-center justify-center text-white shadow-lg transition-transform hover:scale-110 ${link.color}`}
+              className={`w-12 h-12 rounded-full flex items-center justify-center text-white shadow-lg transition-transform hover:scale-110 ${link.color}`}
             >
               <link.icon size={22} weight="fill" />
             </a>
@@ -84,9 +83,8 @@ const FloatingContact = () => {
       {/* Main Toggle Button */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className={`pointer-events-auto w-14 h-14 rounded-full flex items-center justify-center text-white shadow-xl transition-all duration-500 outline-none ${
-          isOpen ? "bg-secondary rotate-180" : "bg-primary hover:scale-105"
-        }`}
+        className={`pointer-events-auto w-14 h-14 rounded-full flex items-center justify-center text-white shadow-xl transition-all duration-500 outline-none ${isOpen ? "bg-secondary rotate-180" : "bg-primary hover:scale-105"
+          }`}
       >
         <div className="relative w-6 h-6 flex items-center justify-center">
           <ChatCircleDots
