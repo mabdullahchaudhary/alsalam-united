@@ -56,9 +56,7 @@ try {
     if ($pdo->query("SELECT COUNT(*) FROM hero_stats")->fetchColumn() == 0) {
         $defaultStats = [
             [150, '+', '+', 'Projects', 'مشاريع', 'Buildings'],
-            [100, '+', '+', 'Fleet Unit', 'وحدة أسطول', 'Truck'],
-            [50, 'k+', 'ألف+', 'Qty Supp.', 'الكمية الموردة', 'ChartBar'],
-            [30, '', '', 'Awards', 'جوائز', 'Trophy']
+            [50, 'k+', 'ألف+', 'Qty Supp.', 'الكمية الموردة', 'ChartBar']
         ];
         $stmt = $pdo->prepare("INSERT INTO hero_stats (stat_value, stat_suffix_en, stat_suffix_ar, stat_label_en, stat_label_ar, icon_name) VALUES (?, ?, ?, ?, ?, ?)");
         foreach ($defaultStats as $stat) $stmt->execute($stat);

@@ -13,7 +13,7 @@ try {
     if (!$data) exit;
 
     $action = $data['action'] ?? '';
-    $type = $data['type'] === 'products' ? 'products' : 'services';
+    $type = 'products';
 
     // Drop legacy columns just in case get_all wasn't fired
     try { $pdo->exec("ALTER TABLE {$type} DROP COLUMN title;"); } catch(Exception $e) {}

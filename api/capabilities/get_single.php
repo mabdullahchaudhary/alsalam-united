@@ -10,7 +10,7 @@ if (!isset($_GET['type']) || !isset($_GET['slug'])) {
     exit;
 }
 
-$type = $_GET['type'] === 'products' ? 'products' : 'services';
+$type = 'products';
 $slug = $_GET['slug'];
 
 try {
