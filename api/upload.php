@@ -20,7 +20,7 @@ if (isset($_FILES['image']) && $_FILES['image']['error'] === UPLOAD_ERR_OK) {
         chmod($destPath, 0644);
         
         $protocol = isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http";
-        $url = $protocol . "://" . $_SERVER['HTTP_HOST'] . "/point-backend/uploads/" . $fileName;
+        $url = $protocol . "://" . $_SERVER['HTTP_HOST'] . "/alsalam/uploads/" . $fileName;
         
         echo json_encode(["status" => "success", "url" => $url]);
     } else {
