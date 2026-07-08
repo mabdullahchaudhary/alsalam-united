@@ -136,15 +136,22 @@ const Hero = () => {
     fetch(API_URL)
       .then((res) => res.json())
       .then((data) => {
-        if (!data.error && data.stats) {
+        if (!data.error) {
+          setDynamicSlides(
+            data.slides && data.slides.length > 0 ? data.slides : defaultFallbackSlides
+          );
           setDynamicStats(
-            data.stats.length > 0 ? data.stats : defaultFallbackStats,
+            data.stats && data.stats.length > 0 ? data.stats : defaultFallbackStats
           );
         } else {
           setDynamicStats(defaultFallbackStats);
+          setDynamicSlides(defaultFallbackSlides);
         }
       })
-      .catch(() => setDynamicStats(defaultFallbackStats));
+      .catch(() => {
+        setDynamicStats(defaultFallbackStats);
+        setDynamicSlides(defaultFallbackSlides);
+      });
   }, []);
 
   const dynamicWords = [
